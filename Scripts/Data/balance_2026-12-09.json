@@ -1,0 +1,16 @@
+{
+  "source": "Названия катастроф и улик, 2026-12-09",
+  "defences": {
+    "Protection": {"Metal": 2},
+    "LSS": {"Filter": 2},
+    "Generator": {"Electricity": 2}
+  },
+  "catastrophes": {
+    "Earthquake": {"clues": ["LowRumble", "AnimalEscape"], "defences": {"Protection": 2}},
+    "EMP": {"clues": ["RadioInterference", "AnimalEscape"], "defences": {"Generator": 2}},
+    "ToxicEmission": {"clues": ["StrangeParticles", "AnimalEscape"], "defences": {"LSS": 2}},
+    "MeteorShower": {"clues": ["LowRumble", "StrangeParticles"], "defences": {"Protection": 1, "Generator": 1}},
+    "Firestorm": {"clues": ["LowRumble", "RadioInterference"], "defences": {"Protection": 1, "LSS": 1}},
+    "RadiationStorm": {"clues": ["RadioInterference", "StrangeParticles"], "defences": {"LSS": 1, "Generator": 1}}
+  }
+}

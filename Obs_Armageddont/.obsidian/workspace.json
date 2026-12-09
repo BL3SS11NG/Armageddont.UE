@@ -1,0 +1,246 @@
+{
+  "main": {
+    "id": "6a056bcdb67bf36a",
+    "type": "split",
+    "children": [
+      {
+        "id": "517ac85a8df44fb7",
+        "type": "tabs",
+        "dimension": 38.7037037037037,
+        "children": [
+          {
+            "id": "e251677223fd5ece",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "B_ActionControlActor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "B_ActionControlActor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "639dcc9b0ccd1717",
+        "type": "tabs",
+        "dimension": 61.29629629629629,
+        "children": [
+          {
+            "id": "78c0c456b1984b51",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "01 - Игровая логика.canvas",
+                "viewState": {
+                  "x": 554.6807653575024,
+                  "y": 925.3272910372607,
+                  "zoom": -1.4046485190896718
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "01 - Игровая логика"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fcc4b85580aa56a9",
+    "type": "split",
+    "children": [
+      {
+        "id": "389257069e03ad77",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "472b72fab126b2fa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "2130d59658fdc0ec",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "30d3aaeb34954bc0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "80dbd922345e09a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "655248e1ee9c4db9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "964ed9d6a642565b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "20d312bbff5580e9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "77a114f8ce07255f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "0b524c371ba16109",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "c65886fad3676f33",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Добро пожаловать.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "78c0c456b1984b51",
+  "lastOpenFiles": [
+    "02 - Взаимодействие и представление.canvas",
+    "01 - Игровая логика.canvas",
+    "B_ActionControlActor.md",
+    "B_BoardPlayerController.md",
+    "B_StationaryPlayerPawn.md",
+    "B_InteractionComponent.md",
+    "BI_Interactable.md",
+    "B_Bunker.md",
+    "B_Clue.md",
+    "03 - Правила и сценарии.md",
+    "Добро пожаловать.md",
+    "B_WorldDisplayActor.md",
+    "B_Round.md",
+    "B_ResourceInventory.md",
+    "B_RepairAction.md",
+    "B_PanelActor.md",
+    "B_InteractableActor.md",
+    "B_InspectableObjectActor.md",
+    "00 - Начало.md",
+    "B_GatherResourceAction.md",
+    "B_GameWorldPresenter.md",
+    "B_GameManager.md",
+    "B_GameAction.md",
+    "B_DefenseBlock.md",
+    "B_CheckClueAction.md",
+    "B_Catastrophe.md",
+    "B_BuildDefenseAction.md"
+  ]
+}

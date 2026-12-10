@@ -6,7 +6,7 @@
       {
         "id": "517ac85a8df44fb7",
         "type": "tabs",
-        "dimension": 38.7037037037037,
+        "dimension": 38.70370370370371,
         "children": [
           {
             "id": "e251677223fd5ece",
@@ -27,7 +27,7 @@
       {
         "id": "639dcc9b0ccd1717",
         "type": "tabs",
-        "dimension": 61.29629629629629,
+        "dimension": 61.2962962962963,
         "children": [
           {
             "id": "78c0c456b1984b51",
@@ -37,8 +37,8 @@
               "state": {
                 "file": "01 - Игровая логика.canvas",
                 "viewState": {
-                  "x": 554.6807653575024,
-                  "y": 925.3272910372607,
+                  "x": 810.9617396236545,
+                  "y": 963.4518673715271,
                   "zoom": -1.4046485190896718
                 }
               },
@@ -213,11 +213,11 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "78c0c456b1984b51",
+  "active": "e251677223fd5ece",
   "lastOpenFiles": [
-    "02 - Взаимодействие и представление.canvas",
     "01 - Игровая логика.canvas",
     "B_ActionControlActor.md",
+    "02 - Взаимодействие и представление.canvas",
     "B_BoardPlayerController.md",
     "B_StationaryPlayerPawn.md",
     "B_InteractionComponent.md",
